@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="Create printFileEx.py">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/skill_proj.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="moved .gitignore from .venv">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/new_site/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/new_site/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/new_site/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/new_site/urls.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,6 +15,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -33,14 +32,20 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
-    "settings.editor.selected.configurable": "vcs.Git"
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ilya.golubev\PycharmProjects\skill_proj" />
+    </key>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="" />
@@ -73,7 +78,15 @@
       <option name="project" value="LOCAL" />
       <updated>1772780834548</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="moved .gitignore from .venv">
+      <option name="closed" value="true" />
+      <created>1772799968237</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1772799968237</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -91,6 +104,7 @@
     <MESSAGE value="initial commit" />
     <MESSAGE value="Create Django project" />
     <MESSAGE value="Create printFileEx.py" />
-    <option name="LAST_COMMIT_MESSAGE" value="Create printFileEx.py" />
+    <MESSAGE value="moved .gitignore from .venv" />
+    <option name="LAST_COMMIT_MESSAGE" value="moved .gitignore from .venv" />
   </component>
 </project>
