@@ -1,5 +1,9 @@
 from django.db import models
 from django.contrib.auth.models import User
+
+
+
+
 # Create your models here.
 class Product(models.Model):
     class Meta:
@@ -11,6 +15,15 @@ class Product(models.Model):
     discount = models.PositiveSmallIntegerField(default=0)
     created_at = models.DateTimeField(auto_now_add=True)
     archived = models.BooleanField(default=False)
+
+    # @property
+    # def description_short(self) -> str:
+    #     if len(self.description)<48:
+    #         return self.description
+    #     return self.description[:48] + "..."
+
+    def __str__(self) -> str:
+        return f"Product(pk={self.pk}, name={self.name!r})"
 
 class Order(models.Model):
     delivery_address = models.TextField(null=True, blank=True)

@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="added templates, filters and tags">
+    <list default="true" id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="new migrations">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/shopapp/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/admin.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/new_site/shopapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/new_site/shopapp/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/new_site/shopapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -95,7 +94,23 @@
       <option name="project" value="LOCAL" />
       <updated>1773214461134</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="added groups, products and orders lists;&#10;made new migrations">
+      <option name="closed" value="true" />
+      <created>1774254551699</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1774254551699</updated>
+    </task>
+    <task id="LOCAL-00007" summary="new migrations">
+      <option name="closed" value="true" />
+      <created>1774254682499</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1774254682499</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -115,6 +130,8 @@
     <MESSAGE value="Create printFileEx.py" />
     <MESSAGE value="moved .gitignore from .venv" />
     <MESSAGE value="added templates, filters and tags" />
-    <option name="LAST_COMMIT_MESSAGE" value="added templates, filters and tags" />
+    <MESSAGE value="added groups, products and orders lists;&#10;made new migrations" />
+    <MESSAGE value="new migrations" />
+    <option name="LAST_COMMIT_MESSAGE" value="new migrations" />
   </component>
 </project>
