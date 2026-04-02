@@ -27,6 +27,7 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
+MAX_FILE_SIZE = 1*1024*1024
 
 # Application definition
 

@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="new changes for admin's site">
+    <list default="true" id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="added new app, middleware">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/new_site/new_site/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/new_site/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/new_site/new_site/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/new_site/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/requestdataapp/middlewares.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/requestdataapp/middlewares.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/requestdataapp/templates/requestdataapp/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/requestdataapp/templates/requestdataapp/base.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/requestdataapp/templates/requestdataapp/file-upload.html" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/requestdataapp/templates/requestdataapp/file-upload.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/requestdataapp/templates/requestdataapp/user-bio-form.html" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/requestdataapp/templates/requestdataapp/user-bio-form.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/requestdataapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/requestdataapp/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/shopapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/shopapp/templates/shopapp/orders-list.html" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/templates/shopapp/orders-list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/shopapp/templates/shopapp/products-list.html" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/templates/shopapp/products-list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/shopapp/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/shopapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -14,8 +23,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -123,7 +132,15 @@
       <option name="project" value="LOCAL" />
       <updated>1774341047798</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="added new app, middleware">
+      <option name="closed" value="true" />
+      <created>1774950319893</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1774950319893</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -146,6 +163,7 @@
     <MESSAGE value="added groups, products and orders lists;&#10;made new migrations" />
     <MESSAGE value="new migrations" />
     <MESSAGE value="new changes for admin's site" />
-    <option name="LAST_COMMIT_MESSAGE" value="new changes for admin's site" />
+    <MESSAGE value="added new app, middleware" />
+    <option name="LAST_COMMIT_MESSAGE" value="added new app, middleware" />
   </component>
 </project>

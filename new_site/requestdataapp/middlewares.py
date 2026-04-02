@@ -6,7 +6,7 @@ from django.http import HttpResponse, HttpRequest
 
 class ThrottleMiddleware:
     requests = {}
-    THROTTLE_SECONDS = 3
+    THROTTLE_SECONDS = 0.01
 
     def __init__(self, get_response):
         self.get_response = get_response
