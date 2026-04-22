@@ -6,9 +6,9 @@
 
 {% block body %}
     <h1>Orders:</h1>
-    {%if orders%}
+    {%if object_list%}
         <div>
-            {% for order in orders %}
+            {% for order in object_list %}
                 <div>
                     <p>Delivery_address: {{order.delivery_address}}</p>
                     <p>Order by user: {% firstof order.user.first_name order.user.username %}</p>
@@ -23,6 +23,10 @@
                             {% endfor %}
                         </ul>
                     </div>
+                </div>
+                <div>
+                    <p><a href="{% url 'shopapp:order_details' pk=order.pk %}">More details of order # {{ order.pk }}</a>
+
                 </div>
             {% endfor %}
         </div>
