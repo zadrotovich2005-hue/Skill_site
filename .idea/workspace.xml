@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="added new functional for products and order lists">
+    <list default="true" id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="added new Login/Logout/Cookies/Session functional">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/myauth/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/myauth/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/myauth/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/myauth/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/myauth/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/myauth/views.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/new_site/new_site/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/new_site/settings.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/new_site/new_site/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/new_site/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/shopapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/shopapp/templates/shopapp/products-list.html" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/templates/shopapp/products-list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/shopapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/shopapp/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,6 +40,7 @@
   &quot;keyToString&quot;: {
     &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.urls.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
@@ -148,7 +155,15 @@
       <option name="project" value="LOCAL" />
       <updated>1776844740074</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="added new Login/Logout/Cookies/Session functional">
+      <option name="closed" value="true" />
+      <created>1777029583412</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1777029583412</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -174,6 +189,7 @@
     <MESSAGE value="added new app, middleware" />
     <MESSAGE value="added forms, validations and new data to db" />
     <MESSAGE value="added new functional for products and order lists" />
-    <option name="LAST_COMMIT_MESSAGE" value="added new functional for products and order lists" />
+    <MESSAGE value="added new Login/Logout/Cookies/Session functional" />
+    <option name="LAST_COMMIT_MESSAGE" value="added new Login/Logout/Cookies/Session functional" />
   </component>
 </project>

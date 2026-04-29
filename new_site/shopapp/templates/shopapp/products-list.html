@@ -13,15 +13,17 @@
                     <p><a href="{% url 'shopapp:product_details' pk=product.pk%}">Name: {{product.name}}</a></p>
                     <p>Price: {{product.price}}</p>
                     <p>Discount: {% firstof product.discount 'no discount' %}</p>
+                    <p>Created by: {{ product.created_by.username}}</p>
                 </div>
             {% endfor %}
         </div>
     {% else %}
         <h3>No products yet!</h3>
     {% endif %}
-
     <div>
-        <a href="{% url 'shopapp:product_create' %}">
-        Create a new product</a>
+        {% if perms.shopapp.add_product %}
+            <a href="{% url 'shopapp:product_create' %}">
+            Create a new product</a>
+        {% endif %}
     </div>
 {% endblock %}

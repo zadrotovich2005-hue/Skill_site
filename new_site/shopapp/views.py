@@ -1,3 +1,6 @@
+from os import name
+
+from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin, UserPassesTestMixin
 from django.http import HttpResponse, HttpRequest, HttpResponseRedirect
 from django.shortcuts import render, redirect, reverse, get_object_or_404
 from timeit import default_timer
@@ -51,15 +54,34 @@ class ProductListView(ListView):
     queryset = Product.objects.filter(archived=False)
     context_object_name = "products"
 
-class ProductCreateView(CreateView):
+class ProductCreateView(PermissionRequiredMixin, UserPassesTestMixin,CreateView):
+    def test_func(self):
+        return self.request.user.is_superuser
+
+    permission_required = "shopapp.add_product"
     model = Product
     fields = "name", "price", "description", "discount"
     success_url = reverse_lazy("shopapp:products_list")
+    def form_valid(self, form):
+        form.instance.created_by = self.request.user
+        return super().form_valid(form)
 
-class ProductUpdateView(UpdateView):
+
+
+class ProductUpdateView(UserPassesTestMixin, UpdateView):
     model = Product
     fields = "name", "price", "description", "discount"
     template_name_suffix = "_update_form"
+
+    def test_func(self):
+        user = self.request.user
+        if user.is_superuser:
+            return True
+
+        product = self.get.object()
+        has_perm = user.has_perm("shopapp.change_product")
+        is_author = product.created_by == user
+        return has_perm and is_author
 
     def get_success_url(self):
         return reverse(
@@ -86,7 +108,7 @@ class OrderCreateView(CreateView):
     fields = "user","products",
     success_url = reverse_lazy("shopapp:orders_list")
 
-class OrdersListView(ListView):
+class OrdersListView(LoginRequiredMixin,ListView):
     template_name = 'shopapp/orders_list.html'
     context_object_name = "order"
     queryset = (
@@ -95,7 +117,8 @@ class OrdersListView(ListView):
         .prefetch_related("products")
     )
 
-class OrderDetailView(DetailView):
+class OrderDetailView(PermissionRequiredMixin, DetailView):
+    permission_required = "shopapp.view_order"
     queryset = (
         Order.objects
         .select_related("user")
