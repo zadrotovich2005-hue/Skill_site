@@ -1,7 +1,8 @@
 from os import name
 
+from django.contrib.auth.decorators import user_passes_test
 from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin, UserPassesTestMixin
-from django.http import HttpResponse, HttpRequest, HttpResponseRedirect
+from django.http import HttpResponse, HttpRequest, HttpResponseRedirect, JsonResponse
 from django.shortcuts import render, redirect, reverse, get_object_or_404
 from timeit import default_timer
 from django.contrib.auth.models import Group
@@ -100,9 +101,6 @@ class ProductDeleteView(DeleteView):
         return HttpResponseRedirect(success_url)
 
 
-
-
-
 class OrderCreateView(CreateView):
     model = Order
     fields = "user","products",
@@ -141,3 +139,18 @@ class OrderDeleteView(DeleteView):
     model = Order
     success_url = reverse_lazy('shopapp:orders_list')
 
+
+@user_passes_test(lambda u: u.is_staff)
+def orders_export_view(request):
+    orders = Order.objects.prefetch_related("products").all()
+
+    orders_list = []
+    for order in orders:
+        orders_list.append({
+            "id": order.pk,
+            "delivery_address": order.delivery_address,
+            "promocode": order.promocode,
+            "user": order.user_id,  # ID пользователя
+            "products": list(order.products.values_list("id", flat=True)),
+        })
+    return JsonResponse({"orders": orders_list})

@@ -8,6 +8,8 @@
   <h1>Details of order #{{ object.pk }}</h1>
   <div>
     <p>Order by user: {% firstof object.user.first_name object.user.username %}</p>
+    <p>Delivery address: {{ object.delivery_address }}</p>
+    <p>Promocode: {{ object.promocode }}</p>
     <div>
       Product in order:
       <ul>
