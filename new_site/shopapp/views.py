@@ -11,7 +11,7 @@ from django.views import View
 from django.views.generic import TemplateView, ListView, DetailView, CreateView, UpdateView, DeleteView
 
 from shopapp.forms import ProductForms, OrderForms
-from shopapp.models import Product, Order
+from shopapp.models import Product, Order, ProductImage
 from .forms import GroupForm
 
 
@@ -46,7 +46,8 @@ class GroupsListView(View):
 
 class ProductDetailsView(DetailView):
     template_name = "shopapp/product-details.html"
-    model = Product
+    #model = Product
+    queryset = Product.objects.prefetch_related("images")
     context_object_name = "product"
 
 class ProductListView(ListView):
@@ -61,7 +62,7 @@ class ProductCreateView(PermissionRequiredMixin, UserPassesTestMixin,CreateView)
 
     permission_required = "shopapp.add_product"
     model = Product
-    fields = "name", "price", "description", "discount"
+    fields = "name", "price", "description", "discount", "preview"
     success_url = reverse_lazy("shopapp:products_list")
     def form_valid(self, form):
         form.instance.created_by = self.request.user
@@ -71,15 +72,17 @@ class ProductCreateView(PermissionRequiredMixin, UserPassesTestMixin,CreateView)
 
 class ProductUpdateView(UserPassesTestMixin, UpdateView):
     model = Product
-    fields = "name", "price", "description", "discount"
+    #fields = "name", "price", "description", "discount", "preview"
     template_name_suffix = "_update_form"
+    form_class = ProductForms
+
 
     def test_func(self):
         user = self.request.user
         if user.is_superuser:
             return True
 
-        product = self.get.object()
+        product = self.get_object()
         has_perm = user.has_perm("shopapp.change_product")
         is_author = product.created_by == user
         return has_perm and is_author
@@ -89,6 +92,15 @@ class ProductUpdateView(UserPassesTestMixin, UpdateView):
             "shopapp:product_details",
             kwargs={"pk":self.object.pk},
         )
+
+    def form_valid(self, form):
+        response = super().form_valid(form)
+        for image in self.request.FILES.getlist("images"):
+            ProductImage.objects.create(
+                product=self.object,
+                image=image,
+            )
+        return response
 
 class ProductDeleteView(DeleteView):
     model = Product

@@ -3,12 +3,16 @@ from http.client import responses
 from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.decorators import login_required, permission_required, user_passes_test
 from django.contrib.auth.forms import UserCreationForm
+from django.contrib.auth.mixins import UserPassesTestMixin
+from django.contrib.auth.models import User
 from django.contrib.auth.views import LogoutView
 from django.http import HttpResponse, HttpRequest, JsonResponse
 from django.shortcuts import render, redirect
 from django.urls import reverse, reverse_lazy
 from django.views import View
-from django.views.generic import TemplateView, CreateView
+from django.views.generic import TemplateView, CreateView, UpdateView, ListView, DetailView
+
+from .forms import ProfileForm
 from .models import Profile
 
 class AboutMeView(TemplateView):
@@ -58,6 +62,39 @@ class MyLogoutView(LogoutView):
     http_method_names = ["get", "post", "options"]
     def get(self, request, *args, **kwargs):
         return self.post(request, *args, **kwargs)
+
+
+class ProfileUpdateView(UserPassesTestMixin, UpdateView):
+    model = Profile
+    form_class = ProfileForm
+    template_name = "myauth/about-me-update.html"
+
+    def get_success_url(self):
+        return reverse_lazy("myauth:user_detail", kwargs={"pk": self.object.user.pk})
+
+    def test_func(self):
+        current_user = self.request.user
+
+        if not current_user.is_authenticated:
+            return False
+
+        if current_user.is_staff:
+            return True
+
+        profile_to_update = self.get_object()
+        return profile_to_update.user == current_user
+
+class UserListView(ListView):
+    model = User
+    template_name = "myauth/users_list.html"
+    context_object_name = "users"
+
+class UserDetailView(DetailView):
+    model = User
+    template_name = "myauth/user_detail.html"
+    context_object_name = "viewed_user"
+
+
 
 @user_passes_test(lambda u: u.is_superuser)
 def set_cookie_view(request):

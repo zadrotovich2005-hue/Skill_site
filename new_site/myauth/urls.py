@@ -15,6 +15,10 @@ urlpatterns = [
     path("logout/", MyLogoutView.as_view(), name="logout"),
     path("about-me/", AboutMeView.as_view(), name="about-me"),
     path("register/", RegisterView.as_view(), name="register"),
+    path("about-me/update/<int:pk>/", ProfileUpdateView.as_view(), name="about-me-update"),
+    path("users/", UserListView.as_view(), name="users_list"),
+    path("users/<int:pk>/", UserDetailView.as_view(), name="user_detail"),
+
 
 
     path("cookie/get/", get_cookie_view, name="cookie-get"),

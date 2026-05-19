@@ -116,6 +116,7 @@ class OrderDetailViewTestCase(TestCase):
 
     @classmethod
     def setUpClass(cls):
+        super().setUpClass()
         cls.user = User.objects.create_user(username="bob_test", password="qwerty")
         view_order_perm = Permission.objects.get(codename="view_order")
         cls.user.user_permissions.add(view_order_perm)
@@ -154,6 +155,7 @@ class OrdersExportTestCase(TestCase):
 
     @classmethod
     def setUpClass(cls):
+        super().setUpClass()
         cls.user = User.objects.create_user(
             username="bob_test",
             password="qwerty",
@@ -166,15 +168,6 @@ class OrdersExportTestCase(TestCase):
 
     def setUp(self):
         self.client.force_login(self.user)
-        if not Order.objects.exists():
-            product = Product.objects.first()
-            order = Order.objects.create(
-                user=self.user,
-                delivery_address="??. ??????????, ?. 1",
-                promocode="EXPORT100"
-            )
-            if product:
-                order.products.add(product)
 
     def test_orders_export_json(self):
         response = self.client.get(

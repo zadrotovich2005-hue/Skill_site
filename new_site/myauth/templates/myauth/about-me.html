@@ -6,8 +6,23 @@
 
 {% block body %}
     <h1>User info</h1>
+    <p>Hello, {{ user.username }}</p>
     {% if user.is_authenticated %}
         <h2>Details</h2>
+        <div>
+            {% if user.profile.avatar %}
+              <img src="{{ user.profile.avatar.url }}" alt="Аватар" style="max-width: 150px; border-radius: 50%;">
+            {% else %}
+              <p><em>Аватарки в профиле пользователя нет</em></p>
+            {% endif %}
+        </div>
+        <br>
+        {% if user.profile %}
+          <a href="{% url 'myauth:about-me-update' pk=user.profile.pk %}">Изменить аватарку</a>
+        {% else %}
+          <p style="color: red;">Ошибка: у вашего аккаунта отсутствует профиль в базе данных.</p>
+        {% endif %}
+
         <p>Username: {{user.username}}</p>
         <p>First name: {{user.firstname}}</p>
         <p>Last name: {{user.lastname}}</p>
