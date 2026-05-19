@@ -1,0 +1,24 @@
+{% extends 'myauth/base.html' %}
+
+{% block body %}
+  <h2>Профиль пользователя {{ viewed_user.username }}</h2>
+
+  <div>
+    {% if viewed_user.profile.avatar %}
+      <img src="{{ viewed_user.profile.avatar.url }}" alt="Аватар" style="max-width: 150px; border-radius: 50%;">
+    {% else %}
+      <p><em>Аватарки в профиле пользователя нет</em></p>
+    {% endif %}
+  </div>
+
+  <p>Имя: {{ viewed_user.first_name }}</p>
+  <p>Email: {{ viewed_user.email }}</p>
+
+  {% if user.is_staff or user.pk == viewed_user.pk %}
+    <br>
+    <a href="{% url 'myauth:about-me-update' pk=viewed_user.profile.pk %}">Редактировать аватарку пользователя</a>
+  {% endif %}
+
+  <br><br>
+  <a href="{% url 'myauth:users_list' %}">Назад к списку</a>
+{% endblock %}

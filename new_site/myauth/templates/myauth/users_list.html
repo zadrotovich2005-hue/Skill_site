@@ -1,0 +1,12 @@
+{% extends 'myauth/base.html' %}
+
+{% block body %}
+  <h2>Список пользователей</h2>
+  <ul>
+    {% for u in users %}
+      <li>
+        <a href="{% url 'myauth:user_detail' pk=u.pk %}">{{ u.username }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+{% endblock %}
