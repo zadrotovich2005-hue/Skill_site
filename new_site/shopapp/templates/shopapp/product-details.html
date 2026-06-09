@@ -1,21 +1,33 @@
 {% extends 'shopapp/base.html' %}
 
+{% load i18n %}
+
+
 {% block title %}
-    Product #{{product.pk}}
+    {% translate "Product" as text_product %}
+    {{ text_product }} #{{ product.pk }}
 {% endblock %}
 
+
 {% block body %}
-    <h1>Product <strong>{{ product.name }}</strong></h1>
+    <h1>{% translate "Product" %}: <strong>{{ product.name }}</strong></h1>
     <div>
-        <div> Description: <em>{{ product.description }}</em></div>
-        <div> Price: <em>{{ product.price }}</em></div>
-        <div> Discount: <em>{{ product.discount }}</em></div>
-        <div> Archived: <em>{{ product.archived }}</em></div>
+        <div>{% translate "Description" %}: <em>{{ product.description }}</em></div>
+        <div>{% translate "Price" %}: <em>{{ product.price }}</em></div>
+        <div>{% translate "Discount" %}: <em>{{ product.discount }}</em></div>
+        <div>{% translate "Archived" %}: <em>{{ product.archived }}</em></div>
 
         {% if product.preview %}
             <img src="{{ product.preview.url }}" alt="{{ product.preview.name }}">
         {% endif  %}
-        <h3>Images:</h3>
+        <h3>{% translate "Images" %}:</h3>
+
+        {% blocktranslate count counter=product.images.count %}
+            Available {{ counter }} image for this product.
+        {% plural %}
+            Available {{ counter }} images for this product.
+        {% endblocktranslate %}
+
         <div>
             {% for image in product.images.all %}
                 <div>
@@ -23,7 +35,7 @@
                     <div>{{ image.description }}</div>
                 </div>
             {% empty %}
-                <div>No images</div>
+                <div>{% translate "No images" %}</div>
             {% endfor %}
 
         </div>
@@ -31,13 +43,13 @@
 
     </div>
     <div>
-        <a href="{% url 'shopapp:product_update' pk=product.pk%}"> Update product</a>
+        <a href="{% url 'shopapp:product_update' pk=product.pk%}"> {% translate "Update product" %}</a>
     </div>
     <div>
-        <a href="{% url 'shopapp:product_delete' pk=object.pk %}">Archive product</a>
+        <a href="{% url 'shopapp:product_delete' pk=object.pk %}">{% translate "Archive product" %}</a>
     </div>
     <div>
-        <a href="{% url 'shopapp:products_list' %}"> Back to products list</a>
+        <a href="{% url 'shopapp:products_list' %}"> {% translate "Back to products list" %}</a>
     </div>
 
 {% endblock %}

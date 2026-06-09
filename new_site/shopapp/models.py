@@ -1,5 +1,6 @@
 from django.db import models
 from django.contrib.auth.models import User
+from django.utils.translation import gettext_lazy as _
 
 def product_preview_directory_path(instance: "Product", filename:str) -> str:
     return "products/product {pk}/preview/{filename}".format(
@@ -11,6 +12,9 @@ def product_preview_directory_path(instance: "Product", filename:str) -> str:
 class Product(models.Model):
     class Meta:
         ordering = ["name", "price"]
+        verbose_name = _("product")
+        verbose_name_plural = _("products")
+
 
     name = models.CharField(max_length=100)
     description = models.TextField(null=False, blank=True)
@@ -50,3 +54,8 @@ class Order(models.Model):
     user = models.ForeignKey(User, on_delete=models.PROTECT)
     products = models.ManyToManyField(Product, related_name="orders")
     receipt = models.FileField(null=True, upload_to='orders/receipt')
+
+    class Meta:
+        # Перевод имени модели в единственном и множественном числе
+        verbose_name = _("order")
+        verbose_name_plural = _("orders")

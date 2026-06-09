@@ -1,4 +1,3 @@
-from http.client import responses
 
 from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.decorators import login_required, permission_required, user_passes_test
@@ -14,6 +13,24 @@ from django.views.generic import TemplateView, CreateView, UpdateView, ListView,
 
 from .forms import ProfileForm
 from .models import Profile
+
+from django.utils.translation import gettext_lazy as _, ngettext
+
+class HelloView(View):
+    welcome_message = _("Hello world!")
+    def get(self, request: HttpRequest):
+        items_str = request.GET.get("items") or 0
+        items = int(items_str)
+        products_line = ngettext(
+            "one product",
+            "{count} products",
+            items,
+        )
+        products_line = products_line.format(count=items)
+        return HttpResponse(
+            f"<h1>{self.welcome_message}</h1>"
+            f"\n<h2>{products_line}</h1>"
+        )
 
 class AboutMeView(TemplateView):
     template_name = 'myauth/about-me.html'
