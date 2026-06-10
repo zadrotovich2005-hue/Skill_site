@@ -9,10 +9,57 @@ from django.contrib.auth.models import Group
 from django.urls import reverse_lazy
 from django.views import View
 from django.views.generic import TemplateView, ListView, DetailView, CreateView, UpdateView, DeleteView
+from django_filters.rest_framework import DjangoFilterBackend
+from rest_framework.filters import SearchFilter, OrderingFilter
+from rest_framework.viewsets import ModelViewSet
 
 from shopapp.forms import ProductForms, OrderForms
 from shopapp.models import Product, Order, ProductImage
 from .forms import GroupForm
+from .serializers import ProductSerializer, OrderSerializer
+
+
+
+class ProductViewSet(ModelViewSet):
+    queryset = Product.objects.all()
+    serializer_class = ProductSerializer
+    filter_backends = [
+        SearchFilter,
+        DjangoFilterBackend,
+        OrderingFilter,
+    ]
+    search_fields = ["name", "description"]
+    filterset_fields = [
+        "name",
+        "description",
+        "created_at",
+        "archived",
+    ]
+    ordering_fields = [
+        "name",
+        "description",
+        "created_at",
+    ]
+
+class OrderViewSet(ModelViewSet):
+    queryset = Order.objects.all()
+    serializer_class = OrderSerializer
+    filter_backends = [
+        SearchFilter,
+        DjangoFilterBackend,
+        OrderingFilter,
+    ]
+    search_fields = ["name", "description"]
+    filterset_fields = [
+        "delivery_address",
+        "created_at",
+    ]
+    ordering_fields = [
+        "delivery_address",
+        "promocode",
+        "created_at",
+    ]
+
 
 
 class ShopIndexView(View):
