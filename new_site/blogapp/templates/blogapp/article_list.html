@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Список статей блога</title>
+</head>
+<body>
+
+    <h1>Все статьи</h1>
+
+    {% for article in articles %}
+        <div class="article-card">
+            <h2>{{ article.title }}</h2>
+            
+            <div class="meta-info">
+                <span><strong>Дата:</strong> {{ article.pub_date|date:"d.m.Y H:i" }}</span> |
+                <span><strong>Автор:</strong> {{ article.author.name }}</span> |
+                <span><strong>Категория:</strong> {{ article.category.name }}</span>
+            </div>
+
+            <div class="tags">
+                <strong>Теги:</strong>
+                {% for tag in article.tags.all %}
+                    <span class="tag">#{{ tag.name }}</span>
+                {% empty %}
+                    <span class="meta-info">Теги отсутствуют</span>
+                {% endfor %}
+            </div>
+        </div>
+    {% empty %}
+        <p>Статей пока нет.</p>
+    {% endfor %}
+
+</body>
+</html>

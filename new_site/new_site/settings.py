@@ -12,10 +12,10 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 
 from pathlib import Path
 
-from django.conf.global_settings import LOGIN_REDIRECT_URL, LOCALE_PATHS
+from django.conf.global_settings import LOGIN_REDIRECT_URL, LOCALE_PATHS, LOGGING
 from django.urls import reverse_lazy
 from django.utils.translation import gettext_lazy as _
-
+from drf_spectacular.settings import SPECTACULAR_DEFAULTS
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -46,11 +46,14 @@ INSTALLED_APPS = [
 
     'rest_framework',
     'django_filters',
+    'drf_spectacular',
+    'django.contrib.admindocs',
     
     'shopapp.apps.ShopappConfig',
     'requestdataapp.apps.RequestdataappConfig',
     'myauth.apps.MyauthConfig',
     'myapiapp.apps.MyapiappConfig',
+    'blogapp.apps.BlogappConfig'
 ]
 
 MIDDLEWARE = [
@@ -61,6 +64,7 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    'django.contrib.admindocs.middleware.XViewMiddleware',
     'requestdataapp.middlewares.ThrottleMiddleware',
     'django.middleware.locale.LocaleMiddleware'
 ]
@@ -150,11 +154,43 @@ LOGIN_REDIRECT_URL = reverse_lazy("myauth:about-me")
 
 LOGIN_URL = reverse_lazy("myauth:login")
 
+LOGGING = {
+    'version': 1,
+    'filters': {
+        'require_debug_true':{
+            '()': 'django.utils.log.RequireDebugTrue',
+        },
+    },
+    'handlers':{
+        'console':{
+            'level': 'DEBUG',
+            'filters': ['require_debug_true'],
+            'class': 'logging.StreamHandler',
+        },
+    },
+    'loggers':{
+        'django.db.backends':{
+            'level': 'DEBUG',
+            'handlers':['console'],
+        }
+    },
+}
+
+
+
 REST_FRAMEWORK = {
     "DEFAULT_PAGINATION_CLASS": "rest_framework.pagination.PageNumberPagination",
     "PAGE_SIZE": 10,
     "DEFAULT_FILTER_BACKENDS":[
         "django_filters.rest_framework.DjangoFilterBackend"
     ],
+    'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
+}
+
+SPECTACULAR_SETTINGS = {
+    'TITLE':'Me Site Project API',
+    'DESCRIPTION': 'My site with shop app and custom auth',
+    'VERSION': '1.0.0',
+    'SERVE_INCLUDE_SCHEMA': False,
 }
 

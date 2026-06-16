@@ -10,14 +10,20 @@ def product_preview_directory_path(instance: "Product", filename:str) -> str:
 
 # Create your models here.
 class Product(models.Model):
+    """
+    Модель Product представляет собой товар,
+    который можно продавать в интернет-магазине
+
+    Заказы тут: :model:`shopapp.Order`
+    """
     class Meta:
         ordering = ["name", "price"]
         verbose_name = _("product")
         verbose_name_plural = _("products")
 
 
-    name = models.CharField(max_length=100)
-    description = models.TextField(null=False, blank=True)
+    name = models.CharField(max_length=100, db_index=True)
+    description = models.TextField(null=False, blank=True, db_index=True)
     price = models.DecimalField(default=0, max_digits=8, decimal_places=2)
     discount = models.PositiveSmallIntegerField(default=0)
     created_at = models.DateTimeField(auto_now_add=True)
@@ -27,7 +33,8 @@ class Product(models.Model):
     created_by = models.ForeignKey(
         User,
         on_delete=models.PROTECT,
-        related_name="products"
+        related_name="products",
+        null=True, blank=True,
     )
 
     def __str__(self) -> str:
