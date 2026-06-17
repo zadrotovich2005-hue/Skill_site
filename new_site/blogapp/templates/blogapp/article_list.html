@@ -10,8 +10,9 @@
 
     {% for article in articles %}
         <div class="article-card">
-            <h2>{{ article.title }}</h2>
-            
+           <a href="{% url 'blogapp:article_detail' pk=article.pk %}">
+            {{ article.title }}
+           </a>
             <div class="meta-info">
                 <span><strong>Дата:</strong> {{ article.pub_date|date:"d.m.Y H:i" }}</span> |
                 <span><strong>Автор:</strong> {{ article.author.name }}</span> |

@@ -1,0 +1,31 @@
+{% extends 'admin/base.html' %}
+{% load i18n %}
+
+{% block breadcrumbs %}
+<div class="breadcrumbs">
+    <a href="{% url 'admin:index' %}">{"% translate 'Home' %}</a>
+    <a href="{% url 'admin:app_list' app_label='shopapp' %}>Shopapp</a>
+    <a href="{% url 'admin:shopapp_order_changelist' %}">Заказы</a>
+    Импорт из CSV
+</div>
+{% endblock %}
+
+{% block content %}
+    <div id="content-main">
+        <p>Загрузите файл CSV. Колонки должны строго соответствовать полям модели Order.</p>
+        <form action="." method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            
+            <div class="form-row">
+                {{ form.csv_file.errors }}
+                {{ form.csv_file.label_tag }}
+                {{ form.csv_file }}
+                <p class="help">{{ form.csv_file.help_text }}</p>
+            </div>
+            
+            <div class="submit-row">
+                <input type="submit" value="Начать импорт заказов" class="default">
+            </div>
+        </form>
+    </div>
+{% endblock %}

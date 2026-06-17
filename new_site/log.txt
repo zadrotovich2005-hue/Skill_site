@@ -1,0 +1,1068 @@
+2026-06-16 11:34:06,218 INFO shopapp.views: Rendering shop index
+2026-06-16 11:34:06,411 INFO shopapp.views: Rendering shop index
+2026-06-16 11:34:06,588 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:13,533 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\settings.py changed, reloading.
+2026-06-16 11:36:14,136 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-16 11:36:46,083 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:46,285 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:46,446 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:46,509 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\settings.py changed, reloading.
+2026-06-16 11:36:47,046 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-16 11:36:47,374 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:47,514 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:47,677 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:47,849 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:48,024 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:48,193 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:48,354 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:48,530 INFO shopapp.views: Rendering shop index
+2026-06-16 11:36:48,668 INFO shopapp.views: Rendering shop index
+2026-06-16 11:37:00,732 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\settings.py changed, reloading.
+2026-06-16 11:37:01,411 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-16 11:45:22,089 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\settings.py changed, reloading.
+2026-06-16 11:45:22,914 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-16 11:46:06,780 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\settings.py changed, reloading.
+2026-06-16 11:46:07,455 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-16 11:46:33,533 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\settings.py changed, reloading.
+2026-06-16 11:48:11,092 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 10:33:23,469 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 10:33:38,289 WARNING django.request: Not Found: /favicon.ico
+2026-06-17 10:33:54,605 WARNING django.request: Not Found: /ru/shop/products/export
+2026-06-17 12:09:58,417 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:13:45,123 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:13:45,747 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:13:50,293 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:13:50,935 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:13:56,083 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:13:56,744 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:35:46,901 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:35:47,540 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:38:13,024 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:38:13,754 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:39:35,283 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:39:36,107 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:40:09,968 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:40:10,725 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:40:55,237 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:40:56,141 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:41:06,448 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:41:07,578 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:41:31,165 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:41:31,894 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:41:54,665 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 12:41:55,639 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:42:38,576 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:45:31,825 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:53:50,332 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:53:51,026 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:54:13,895 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:54:14,545 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:54:37,519 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:54:38,128 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:55:10,928 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:55:11,489 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:55:31,388 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:55:32,279 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:55:41,914 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:55:42,616 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:56:19,277 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:56:19,999 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:56:28,727 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:56:29,373 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:56:39,639 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:56:40,256 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:56:54,622 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:56:55,293 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:57:20,436 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:57:21,159 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:57:35,400 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:57:36,064 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:57:46,736 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:57:47,395 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:58:07,330 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:58:08,056 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:58:41,398 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:58:42,016 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 12:59:05,032 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 12:59:05,679 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:02:22,589 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 13:02:23,366 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:02:39,299 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 13:02:40,086 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:02:55,334 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 13:02:55,952 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:03:47,673 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 13:03:49,016 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:03:54,482 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 13:03:55,337 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:04:04,039 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 13:04:05,161 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:04:11,083 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 13:04:12,115 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:04:24,590 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 13:04:26,071 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:04:30,343 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 13:04:31,416 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:07:24,060 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 13:07:24,775 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:08:31,509 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:08:32,560 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:08:41,378 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:08:42,476 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:09:06,175 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:09:06,982 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:09:26,827 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:09:28,284 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:09:53,946 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:09:55,011 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:10:02,844 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:10:04,035 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:10:24,738 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:10:25,572 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:10:49,425 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:10:50,510 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:10:55,331 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:10:56,242 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:11:15,373 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:11:16,225 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:11:43,032 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:11:43,793 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:11:58,796 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:11:59,685 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:12:16,097 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:12:19,071 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:12:44,823 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 13:12:45,701 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:14:19,939 WARNING django.request: Method Not Allowed: /ru/shop/api/products/upload_csv/
+2026-06-17 13:25:57,473 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:25:58,363 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:26:17,902 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\urls.py changed, reloading.
+2026-06-17 13:26:18,840 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:26:36,505 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\urls.py changed, reloading.
+2026-06-17 13:26:37,238 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:26:46,680 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\urls.py changed, reloading.
+2026-06-17 13:26:47,685 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:26:52,926 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\urls.py changed, reloading.
+2026-06-17 13:26:53,806 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:30:05,878 ERROR django.request: Internal Server Error: /blog/articles/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'article_detail' not found. 'article_detail' is not a valid view function or pattern name.
+2026-06-17 13:30:07,086 ERROR django.request: Internal Server Error: /blog/articles/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'article_detail' not found. 'article_detail' is not a valid view function or pattern name.
+2026-06-17 13:30:34,574 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\urls.py changed, reloading.
+2026-06-17 13:30:35,641 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:30:43,475 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\urls.py changed, reloading.
+2026-06-17 13:30:44,497 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:31:55,946 ERROR django.request: Internal Server Error: /blog/articles/1/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader.py", line 47, in select_template
+    raise TemplateDoesNotExist(", ".join(template_name_list), chain=chain)
+django.template.exceptions.TemplateDoesNotExist: blogapp/article_detail.html
+2026-06-17 13:37:48,470 ERROR django.request: Internal Server Error: /blog/articles/1/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'articles' not found. 'articles' is not a valid view function or pattern name.
+2026-06-17 13:37:49,496 ERROR django.request: Internal Server Error: /blog/articles/1/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'articles' not found. 'articles' is not a valid view function or pattern name.
+2026-06-17 13:37:50,321 ERROR django.request: Internal Server Error: /blog/articles/1/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'articles' not found. 'articles' is not a valid view function or pattern name.
+2026-06-17 13:37:51,160 ERROR django.request: Internal Server Error: /blog/articles/1/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'articles' not found. 'articles' is not a valid view function or pattern name.
+2026-06-17 13:37:58,822 ERROR django.request: Internal Server Error: /blog/articles/1/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'articles_list' not found. 'articles_list' is not a valid view function or pattern name.
+2026-06-17 13:37:59,981 ERROR django.request: Internal Server Error: /blog/articles/1/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'articles_list' not found. 'articles_list' is not a valid view function or pattern name.
+2026-06-17 13:39:05,742 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:39:06,521 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:40:35,089 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:40:35,683 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:41:39,651 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:41:40,472 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:41:51,695 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:41:52,639 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:42:14,623 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:42:15,419 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:42:35,675 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:42:36,777 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:43:17,637 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:43:18,386 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:44:09,877 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:44:10,741 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:44:44,184 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:44:44,854 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:45:14,179 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:45:15,157 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:45:36,492 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:45:38,253 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:45:58,097 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:45:58,972 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:46:16,664 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:46:17,782 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:46:26,508 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:46:27,429 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:47:02,248 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:47:03,386 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:47:53,209 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:47:53,913 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:48:01,507 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\urls.py changed, reloading.
+2026-06-17 13:48:02,438 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:48:16,816 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\urls.py changed, reloading.
+2026-06-17 13:48:18,294 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:48:26,781 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\urls.py changed, reloading.
+2026-06-17 13:48:27,670 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:48:40,238 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:49:19,756 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\urls.py changed, reloading.
+2026-06-17 13:49:20,817 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:49:35,952 ERROR django.request: Internal Server Error: /blog/articles/latest/feed/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\syndication\views.py", line 40, in __call__
+    feedgen = self.get_feed(obj, request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\syndication\views.py", line 192, in get_feed
+    description = self._get_dynamic_attr("item_description", item)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\syndication\views.py", line 103, in _get_dynamic_attr
+    return attr(obj)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py", line 39, in item_description
+    return item.body[:200]
+           ^^^^^^^^^
+AttributeError: 'Article' object has no attribute 'body'
+2026-06-17 13:50:09,332 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:50:10,189 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:57:12,117 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\models.py changed, reloading.
+2026-06-17 13:57:12,872 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:57:21,606 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\models.py changed, reloading.
+2026-06-17 13:57:22,563 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:57:26,338 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\models.py changed, reloading.
+2026-06-17 13:57:27,341 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:57:38,551 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\models.py changed, reloading.
+2026-06-17 13:57:39,597 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:57:42,771 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\views.py changed, reloading.
+2026-06-17 13:57:43,733 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 13:59:46,903 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\urls.py changed, reloading.
+2026-06-17 13:59:47,562 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:00:30,204 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\urls.py changed, reloading.
+2026-06-17 14:00:30,933 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:00:41,342 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\urls.py changed, reloading.
+2026-06-17 14:00:42,025 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:00:49,447 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\urls.py changed, reloading.
+2026-06-17 14:00:50,135 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:01:01,049 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\urls.py changed, reloading.
+2026-06-17 14:01:01,678 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:01:19,197 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\urls.py changed, reloading.
+2026-06-17 14:01:19,969 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:01:39,644 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\urls.py changed, reloading.
+2026-06-17 14:01:40,739 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:02:08,325 ERROR django.request: Internal Server Error: /sitemap.xml
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 23, in inner
+    response = func(request, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 117, in sitemap
+    urls.extend(site.get_urls(page=page, site=req_site, protocol=req_protocol))
+                ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\__init__.py", line 106, in get_urls
+    return self._urls(page, protocol, domain)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\__init__.py", line 124, in _urls
+    paginator_page = self.paginator.page(page)
+                     ^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\__init__.py", line 75, in paginator
+    return paginator.Paginator(self._items(), self.limit)
+                               ~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\__init__.py", line 62, in _items
+    return self.items()
+           ~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\sitemap.py", line 9, in items
+    return Article.objects.filter(pub_date__isnull=False.order_by("pub_date"))
+                                                   ^^^^^^^^^^^^^^
+AttributeError: 'bool' object has no attribute 'order_by'
+2026-06-17 14:02:53,801 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\settings.py changed, reloading.
+2026-06-17 14:02:55,033 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:02:59,427 ERROR django.request: Internal Server Error: /sitemap.xml
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 23, in inner
+    response = func(request, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 117, in sitemap
+    urls.extend(site.get_urls(page=page, site=req_site, protocol=req_protocol))
+                ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\__init__.py", line 106, in get_urls
+    return self._urls(page, protocol, domain)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\__init__.py", line 124, in _urls
+    paginator_page = self.paginator.page(page)
+                     ^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\__init__.py", line 75, in paginator
+    return paginator.Paginator(self._items(), self.limit)
+                               ~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\sitemaps\__init__.py", line 62, in _items
+    return self.items()
+           ~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\sitemap.py", line 9, in items
+    return Article.objects.filter(pub_date__isnull=False.order_by("pub_date"))
+                                                   ^^^^^^^^^^^^^^
+AttributeError: 'bool' object has no attribute 'order_by'
+2026-06-17 14:04:02,894 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\blogapp\sitemap.py changed, reloading.
+2026-06-17 14:04:03,927 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:06:13,932 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\models.py changed, reloading.
+2026-06-17 14:06:14,677 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:06:19,797 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\models.py changed, reloading.
+2026-06-17 14:06:20,506 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:09:41,782 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\sitemaps.py changed, reloading.
+2026-06-17 14:09:42,416 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:09:48,584 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\new_site\urls.py changed, reloading.
+2026-06-17 14:09:49,168 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:14:24,166 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 14:14:24,824 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:15:15,723 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\views.py changed, reloading.
+2026-06-17 14:15:16,327 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:15:41,485 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\urls.py changed, reloading.
+2026-06-17 14:15:42,086 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:15:58,251 WARNING django.request: Not Found: /products/latest/feed/
+2026-06-17 14:16:16,690 WARNING django.request: Not Found: /ru/products/latest/feed/
+2026-06-17 14:16:24,711 ERROR django.request: Internal Server Error: /ru/shop/products/latest/feed/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\syndication\views.py", line 40, in __call__
+    feedgen = self.get_feed(obj, request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\syndication\views.py", line 195, in get_feed
+    self._get_dynamic_attr("item_link", item),
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\syndication\views.py", line 103, in _get_dynamic_attr
+    return attr(obj)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\syndication\views.py", line 60, in item_link
+    return item.get_absolute_url()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\models.py", line 45, in get_absolute_url
+    return reverse("shopapp:product_detail", kwargs={"pk": self.pk})
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'product_detail' not found. 'product_detail' is not a valid view function or pattern name.
+2026-06-17 14:17:06,362 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\models.py changed, reloading.
+2026-06-17 14:17:07,031 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:36:19,698 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\forms.py changed, reloading.
+2026-06-17 14:36:20,326 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:37:03,144 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\forms.py changed, reloading.
+2026-06-17 14:37:03,749 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:42:46,573 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:42:47,181 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:43:17,899 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:43:18,562 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:43:31,432 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:43:32,002 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:43:55,080 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:43:55,753 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:45:00,982 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:45:01,675 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:45:41,349 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:45:42,104 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:47:23,344 ERROR django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: shopapp/orders_changelist.html
+2026-06-17 14:49:59,438 ERROR django.request: Internal Server Error: /admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 303, in _commit
+    return self.connection.commit()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py", line 139, in import_csv
+    order.products.add(*product_ids)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 1228, in add
+    with transaction.atomic(using=db, savepoint=False):
+         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\transaction.py", line 263, in __exit__
+    connection.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 327, in commit
+    self._commit()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 302, in _commit
+    with debug_transaction(self, "COMMIT"), self.wrap_database_errors:
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 303, in _commit
+    return self.connection.commit()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+django.db.utils.IntegrityError: FOREIGN KEY constraint failed
+2026-06-17 14:51:14,033 ERROR django.request: Internal Server Error: /admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 303, in _commit
+    return self.connection.commit()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py", line 139, in import_csv
+    order.products.add(*product_ids)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 1228, in add
+    with transaction.atomic(using=db, savepoint=False):
+         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\transaction.py", line 263, in __exit__
+    connection.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 327, in commit
+    self._commit()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 302, in _commit
+    with debug_transaction(self, "COMMIT"), self.wrap_database_errors:
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 303, in _commit
+    return self.connection.commit()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+django.db.utils.IntegrityError: FOREIGN KEY constraint failed
+2026-06-17 14:52:20,002 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:52:20,655 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:52:25,039 ERROR django.request: Internal Server Error: /admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 303, in _commit
+    return self.connection.commit()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py", line 142, in import_csv
+    order.products.add(*product_ids)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 1228, in add
+    with transaction.atomic(using=db, savepoint=False):
+         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\transaction.py", line 263, in __exit__
+    connection.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 327, in commit
+    self._commit()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 302, in _commit
+    with debug_transaction(self, "COMMIT"), self.wrap_database_errors:
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 303, in _commit
+    return self.connection.commit()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+django.db.utils.IntegrityError: FOREIGN KEY constraint failed
+2026-06-17 14:52:33,920 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:52:45,624 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:52:46,231 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:52:51,505 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:52:52,159 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:52:52,824 ERROR django.request: Internal Server Error: /admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 303, in _commit
+    return self.connection.commit()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py", line 142, in import_csv
+    order.products.add(*product_ids)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 1228, in add
+    with transaction.atomic(using=db, savepoint=False):
+         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\transaction.py", line 263, in __exit__
+    connection.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 327, in commit
+    self._commit()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 302, in _commit
+    with debug_transaction(self, "COMMIT"), self.wrap_database_errors:
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\backends\base\base.py", line 303, in _commit
+    return self.connection.commit()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+django.db.utils.IntegrityError: FOREIGN KEY constraint failed
+2026-06-17 14:55:13,623 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:55:14,234 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:55:20,168 ERROR django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\models\options.py", line 684, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'user_verbose'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 293, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 333, in _get_non_gfk_field
+    field = opts.get_field(name)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\db\models\options.py", line 686, in get_field
+    raise FieldDoesNotExist(
+        "%s has no field named '%s'" % (self.object_name, field_name)
+    )
+django.core.exceptions.FieldDoesNotExist: Order has no field named 'user_verbose'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\test\utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 47, in render
+    return super().render(context)
+           ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\template\library.py", line 363, in render
+    _dict = self.func(*resolved_args, **resolved_kwargs)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 357, in result_list
+    "results": list(results(cl)),
+               ~~~~^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 333, in results
+    yield ResultList(None, items_for_result(cl, res, None))
+          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 324, in __init__
+    super().__init__(*items)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 221, in items_for_result
+    f, attr, value = lookup_field(field_name, result, cl.model_admin)
+                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 302, in lookup_field
+    value = attr(obj)
+  File "C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py", line 123, in user_verbose
+    return obj.user.first_name or obj.username
+                                  ^^^^^^^^^^^^
+AttributeError: 'Order' object has no attribute 'username'
+2026-06-17 14:56:06,193 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:56:06,962 INFO django.utils.autoreload: Watching for file changes with StatReloader
+2026-06-17 14:56:23,245 INFO django.utils.autoreload: C:\Users\ilya.golubev\PycharmProjects\skill_proj\new_site\shopapp\admin.py changed, reloading.
+2026-06-17 14:56:24,010 INFO django.utils.autoreload: Watching for file changes with StatReloader

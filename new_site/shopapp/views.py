@@ -3,8 +3,14 @@
 
 Разные view для интернет-магазина
 """
+
+import logging
+from csv import DictWriter
+from os import write
+
 from django.contrib.auth.decorators import user_passes_test
 from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin, UserPassesTestMixin
+from django.contrib.syndication.views import Feed
 from django.http import HttpResponse, HttpRequest, HttpResponseRedirect, JsonResponse
 from django.shortcuts import render, redirect, reverse, get_object_or_404
 from timeit import default_timer
@@ -14,13 +20,20 @@ from django.views import View
 from django.views.generic import TemplateView, ListView, DetailView, CreateView, UpdateView, DeleteView
 from django_filters.rest_framework import DjangoFilterBackend
 from drf_spectacular.utils import extend_schema, OpenApiResponse
+from rest_framework.decorators import action
 from rest_framework.filters import SearchFilter, OrderingFilter
+from rest_framework.parsers import MultiPartParser
+from rest_framework.response import Response
 from rest_framework.viewsets import ModelViewSet
 
 from shopapp.forms import ProductForms, OrderForms
 from shopapp.models import Product, Order, ProductImage
+from .common import save_csv_products
 from .forms import GroupForm
 from .serializers import ProductSerializer, OrderSerializer
+
+log = logging.getLogger(__name__)
+
 
 
 @extend_schema(description="Product views CRUD")
@@ -29,8 +42,6 @@ class ProductViewSet(ModelViewSet):
     Набор представлений для действий над Product
     Полный CRUD для сущностей товара
     """
-
-
     queryset = Product.objects.all()
     serializer_class = ProductSerializer
     filter_backends = [
@@ -62,6 +73,41 @@ class ProductViewSet(ModelViewSet):
     def retrieve(self, *args, **kwargs):
         return super().retrieve(*args, *kwargs)
 
+    @action(methods=["get"], detail=False)
+    def download_csv(self, request):
+        response = HttpResponse(content_type="text/csv")
+        filename = "products-export.csv"
+        response["Content-Disposition"] = f"attachment; filename={filename}"
+        queryset = self.filter_queryset(self.get_queryset())
+        fields = [
+            "name",
+            "description",
+        ]
+        queryset = queryset.only(*fields)
+        writer = DictWriter(response, fieldnames=fields)
+        writer.writeheader()
+
+        for product in queryset:
+            writer.writerow({
+                field:getattr(product, field)
+                for field in fields
+            })
+            return response
+
+    @action(
+        detail=False,
+        methods=["post"],
+        parser_classes=[MultiPartParser],
+    )
+    def upload_csv(self, request):
+        products = save_csv_products(
+            request.FILES["file"].file,
+            encoding=request.encoding,
+        )
+        serializer = self.get_serializer(products, many=True)
+        return Response(serializer.data)
+
+
 class OrderViewSet(ModelViewSet):
     queryset = Order.objects.all()
     serializer_class = OrderSerializer
@@ -81,8 +127,6 @@ class OrderViewSet(ModelViewSet):
         "created_at",
     ]
 
-
-
 class ShopIndexView(View):
     def get(self, request):
         products = [
@@ -95,6 +139,8 @@ class ShopIndexView(View):
             "products": products,
             "items": 4,
         }
+        log.debug("Products for shop index: %s", products)
+        log.info("Rendering shop index")
         return render(request, 'shopapp/shop-index.html', context=context)
 
 
@@ -235,3 +281,22 @@ def orders_export_view(request):
             "products": list(order.products.values_list("id", flat=True)),
         })
     return JsonResponse({"orders": orders_list})
+
+
+class LatestProductsFeed(Feed):
+    title = "Новинки интернет-магазина"
+    link = "/shop/products/"
+    description = "Обновления ассортимента товаров, скидки и новые поступления."
+
+    def items(self):
+        return Product.objects.filter(archived=False).order_by("-created_at")[:10]
+
+    def item_title(self, item):
+        return item.name
+
+    def item_description(self, item):
+        return (
+            item.description[:150] + "..."
+            if len(item.description) > 150
+            else item.description
+        )
