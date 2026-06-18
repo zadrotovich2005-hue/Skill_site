@@ -24,3 +24,16 @@ class OrderSerializer(serializers.ModelSerializer):
             "promocode",
             "created_at",
         )
+
+class OrderExportSerializer(serializers.ModelSerializer):
+    products = ProductSerializer(many=True, read_only=True)
+
+    class Meta:
+        model = Order
+        fields = (
+            "pk",
+            "delivery_address",
+            "promocode",
+            "created_at",
+            "products",
+        )

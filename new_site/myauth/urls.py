@@ -1,6 +1,6 @@
 from django.contrib.auth.views import LoginView, LogoutView
 from django.urls import path
-
+from django.views.decorators.cache import cache_page
 from .views import *
 
 app_name = 'myauth'
@@ -19,8 +19,6 @@ urlpatterns = [
     path("about-me/update/<int:pk>/", ProfileUpdateView.as_view(), name="about-me-update"),
     path("users/", UserListView.as_view(), name="users_list"),
     path("users/<int:pk>/", UserDetailView.as_view(), name="user_detail"),
-
-
 
     path("cookie/get/", get_cookie_view, name="cookie-get"),
     path("cookie/set/", set_cookie_view, name="cookie-set"),

@@ -1,4 +1,5 @@
 from django.urls import path, include
+from django.views.decorators.cache import cache_page
 from rest_framework.routers import DefaultRouter
 
 from .views import (OrdersListView,
@@ -15,7 +16,7 @@ from .views import (OrdersListView,
                     ProductDeleteView,
                     orders_export_view,
                     ProductViewSet,
-                    OrderViewSet, LatestProductsFeed,
+                    OrderViewSet, LatestProductsFeed, UserOrdersListView, UserOrdersExportView,
                     )
 
 app_name = 'shopapp'
@@ -40,6 +41,8 @@ urlpatterns = [
     path("orders/<int:pk>/archive/", OrderDeleteView.as_view(), name="order_delete"),
     path("orders/export/", orders_export_view, name="order_export"),
     path("products/latest/feed/", LatestProductsFeed(), name="products_feed"),
+    path("users/<int:user_id>/orders/",UserOrdersListView.as_view(),name="user_orders_list"),
+    path("users/<int:user_id>/orders/export/",UserOrdersExportView.as_view(),name="user_orders_export"),
 
 ]
 

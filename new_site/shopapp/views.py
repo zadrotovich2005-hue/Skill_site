@@ -11,12 +11,15 @@ from os import write
 from django.contrib.auth.decorators import user_passes_test
 from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin, UserPassesTestMixin
 from django.contrib.syndication.views import Feed
+from django.core.cache import cache
 from django.http import HttpResponse, HttpRequest, HttpResponseRedirect, JsonResponse
 from django.shortcuts import render, redirect, reverse, get_object_or_404
 from timeit import default_timer
-from django.contrib.auth.models import Group
+from django.contrib.auth.models import Group, User
 from django.urls import reverse_lazy
+from django.utils.decorators import method_decorator
 from django.views import View
+from django.views.decorators.cache import cache_page
 from django.views.generic import TemplateView, ListView, DetailView, CreateView, UpdateView, DeleteView
 from django_filters.rest_framework import DjangoFilterBackend
 from drf_spectacular.utils import extend_schema, OpenApiResponse
@@ -24,13 +27,14 @@ from rest_framework.decorators import action
 from rest_framework.filters import SearchFilter, OrderingFilter
 from rest_framework.parsers import MultiPartParser
 from rest_framework.response import Response
+from rest_framework.views import APIView
 from rest_framework.viewsets import ModelViewSet
 
 from shopapp.forms import ProductForms, OrderForms
 from shopapp.models import Product, Order, ProductImage
 from .common import save_csv_products
 from .forms import GroupForm
-from .serializers import ProductSerializer, OrderSerializer
+from .serializers import ProductSerializer, OrderSerializer, OrderExportSerializer
 
 log = logging.getLogger(__name__)
 
@@ -61,6 +65,10 @@ class ProductViewSet(ModelViewSet):
         "description",
         "created_at",
     ]
+
+    @method_decorator(cache_page(60*2))
+    def list(self, *args, **kwargs):
+        return super().list(*args, **kwargs)
 
     @extend_schema(
         summary="Get one product by ID",
@@ -128,6 +136,7 @@ class OrderViewSet(ModelViewSet):
     ]
 
 class ShopIndexView(View):
+    #@method_decorator(cache_page(60*2))
     def get(self, request):
         products = [
             ('Laptop', 1999),
@@ -141,6 +150,7 @@ class ShopIndexView(View):
         }
         log.debug("Products for shop index: %s", products)
         log.info("Rendering shop index")
+        print("shop index context", context)
         return render(request, 'shopapp/shop-index.html', context=context)
 
 
@@ -300,3 +310,37 @@ class LatestProductsFeed(Feed):
             if len(item.description) > 150
             else item.description
         )
+
+
+class UserOrdersListView(LoginRequiredMixin, ListView):
+    model = Order
+    template_name = "shopapp/user_orders_list.html"
+    context_object_name = "orders"
+
+    def get_queryset(self):
+        user_id = self.kwargs.get("user_id")
+        self.owner = get_object_or_404(User, id=user_id)
+        return Order.objects.filter(user=self.owner).prefetch_related("products")
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context["owner"] = self.owner
+        return context
+
+class UserOrdersExportView(APIView):
+    def get(self, request, user_id):
+        cache_key = f"user_orders_export_{user_id}"
+        cached_data = cache.get(cache_key)
+        if cached_data is not None:
+            return Response(cached_data)
+        user = get_object_or_404(User, id=user_id)
+        orders = (
+            Order.objects.filter(user=user)
+            .order_by("pk")
+            .prefetch_related("products")
+        )
+        serializer = OrderExportSerializer(orders, many=True)
+        serialized_data = serializer.data
+        cache.set(cache_key, serialized_data, timeout=300)
+
+        return Response(serialized_data)
