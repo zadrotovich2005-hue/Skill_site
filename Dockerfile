@@ -1,5 +1,7 @@
 FROM python:3.13.5
 
+ENV PYTHONUNBUFFERED=1
+
 WORKDIR /app
 
 RUN mkdir -p /root/.config/pip/ && \
@@ -8,9 +10,9 @@ RUN mkdir -p /root/.config/pip/ && \
 
 COPY requirements.txt requirements.txt
 
-# Теперь pip гарантированно проигнорирует любые подмененные сертификаты
 RUN pip install --upgrade pip
 RUN pip install -r requirements.txt
 
+COPY new_site .
 
-COPY . .
+CMD ["gunicorn", "new_site.wsgi:application", "--bind", "0.0.0.0:8000"]
