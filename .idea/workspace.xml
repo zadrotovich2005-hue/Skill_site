@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="added cache">
+    <list default="true" id="91104f31-256d-4e96-93a0-ba5559a73f84" name="Changes" comment="added configure for deployment">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_site/log.txt" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/log.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/new_site/new_site/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_site/new_site/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -276,7 +276,15 @@
       <option name="project" value="LOCAL" />
       <updated>1781787631998</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="added configure for deployment">
+      <option name="closed" value="true" />
+      <created>1781862740713</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1781862740713</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
     <servers />
   </component>
   <component name="UnknownFeatures">
@@ -314,7 +322,8 @@
     <MESSAGE value="added blagapp" />
     <MESSAGE value="added import" />
     <MESSAGE value="added cache" />
-    <option name="LAST_COMMIT_MESSAGE" value="added cache" />
+    <MESSAGE value="added configure for deployment" />
+    <option name="LAST_COMMIT_MESSAGE" value="added configure for deployment" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
